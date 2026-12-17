@@ -1,0 +1,9 @@
+item,description,lot,qty,uom,locator,received
+MAT-10001,Ceramic coating,L245001,10,KG,C-30-5,2026-12-10
+MAT-10002,Specialty gas cylinder,L245002,10,EA,A-20-1,2026-12-10
+MAT-10003,Sputtering target,L245003,9,EA,B-07-4,2026-12-11
+MAT-10004,Nickel powder,L245004,50,KG,D-21-2,2026-12-08
+MAT-10005,Specialty gas cylinder,L245005,3,EA,E-13-1,2026-12-07
+MAT-10006,Ceramic coating,L245006,5,KG,C-25-1,2026-12-09
+MAT-10007,Alloy rod,L245007,10,EA,F-30-4,2026-12-10
+MAT-10008,Alloy rod,L245008,12,EA,E-15-2,2026-12-09
